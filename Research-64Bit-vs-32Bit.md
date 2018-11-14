@@ -72,3 +72,25 @@ This would allow the use of 64-Bit bytecode in a potential virtual machine witho
 **Potential pitfall:**
 Having a lot of bytecode instructions may mess with branch prediction in the main loop of the VM...\
 This is just a hypothesis though.
+
+**Idea:**
+Use all unneeded values of the Opcode part of the bytecode for primitive IDs.
+This allows for direct calling of primitives, without switching over the opcode first.
+
+Pseudo-implementation:
+```Cpp
+void interpret(uint64_t instruction)
+{
+    char opcode = instruction & 0x000000000000FFFF;
+    if(opcode > MAX_OPCODE)
+    {
+        callPrimitive(opcode)
+    }
+    else
+    {
+        switch (opcode)
+        {
+            ....
+        }
+    }   
+}
