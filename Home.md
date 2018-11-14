@@ -1,3 +1,3 @@
 Welcome to the Interpreter wiki!
 
-[[Research/Testing|Research]]
+See the sidebar for quicklinks
