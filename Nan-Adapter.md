@@ -19,8 +19,8 @@ An object that may be parameter for an Interpreter.Program construction must hav
 
 ## Function objects
 An object inside a program objects ```function``` attribute must be an object with the following attributes:
-* ```inputs```: An array of input [[**datatype names**|Nan-Adapter-Datatypes]]
-* ```outputs```: An array of output [[**datatype names**|Nan-Adapter-Datatypes]]
+* ```inputs```: An array of input **[[datatype names|Nan-Adapter-Datatypes]]**
+* ```outputs```: An array of output **[[datatype names|Nan-Adapter-Datatypes]]**
 * ```variables```: An array of **variable declarations**
 * ```blocks```: A Map from Number to **block objects**
 * ```start```: A Number that is a valid key of the ```blocks``` attribute
@@ -29,7 +29,7 @@ An object inside a program objects ```function``` attribute must be an object wi
 ## Variable declarations
 A variable declaration is an object with the following attributes:
 * ```ID```: The **variable identifier** (must be of type string)
-* ```type```: Refers to the [[**datatype name**|Nan-Adapter-Datatypes]] of the variables type
+* ```type```: Refers to the **[[datatype name|Nan-Adapter-Datatypes]]** of the variables type
 
 ## block objects
 A block object is an object that must contain at least one attribute:
