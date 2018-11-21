@@ -28,10 +28,10 @@ Statements may contain Program-Flow-Ports as outputs, and contain exactly one Pr
 ## Additional attributes
 According to the blocks type, the following additional attributes must be defined:
 * Value
-    * ```value```: The value of the Block, must be translatable into one of the [[**datatypes**|Nan-Adapter-Datatypes]]
+    * ```value```: The value of the Block, must be translatable into one of the **[[datatypes|Nan-Adapter-Datatypes]]**
 * Function
-    * ```functionID```: A number, that must be either: a key to the ```functions``` attribute of the program, or the ID of a [[**primitive**|Nan-Adapter-Primitives]], depending on the ```primitive``` attribute
-    * ```primitive```: boolean, true if ```functionID``` refers to a [[primitive|Nan-Adapter-Primitives]], false otherwise
+    * ```functionID```: A number, that must be either: a key to the ```functions``` attribute of the program, or the ID of a **[[primitive|Nan-Adapter-Primitives]]**, depending on the ```primitive``` attribute
+    * ```primitive```: boolean, true if ```functionID``` refers to a **[[primitive|Nan-Adapter-Primitives]]**, false otherwise
 * VariableAccess
     * ```variable```: must be a **variable identifier** of the current function
 * VariableWrite
