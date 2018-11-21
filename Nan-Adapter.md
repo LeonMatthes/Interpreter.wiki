@@ -19,34 +19,17 @@ An object that may be parameter for an Interpreter.Program construction must hav
 
 ## Function objects
 An object inside a program objects ```function``` attribute must be an object with the following attributes:
-* ```inputs```: An array of input **datatype names**
-* ```outputs```: An array of output **datatype names**
+* ```inputs```: An array of input [[**datatype names**|Nan-Adapter-Datatypes]]
+* ```outputs```: An array of output [[**datatype names**|Nan-Adapter-Datatypes]]
 * ```variables```: An array of **variable declarations**
 * ```blocks```: A Map from Number to **block objects**
 * ```start```: A Number that is a valid key of the ```blocks``` attribute
 * ```connections```: An array of **connections**
 
-## Datatypes
-The list of available datatypes can be queried by calling:
-```javascript
-Interpreter.datatypes();
-```
-Example return value:
-```javascript
-[ { name: 'Boolean', casts: [ [Object] ] },
-  { name: 'Double', casts: [ [Object] ] } ]
-```
-
-This will return an array of objects. Each of these objects has a ```name``` attribute and a ```casts``` attribute.
-A **datatype name** must always be one of the names returned by this function.
-The ```casts``` attribute is an Array which contains objects with the following attributes:
-* ```target```: The datatype to cast to (always a **datatype name**)
-* ```functionID```: The **primitive function ID** that converts the datatype to the ```target``` type
-
 ## Variable declarations
 A variable declaration is an object with the following attributes:
 * ```ID```: The **variable identifier** (must be of type string)
-* ```type```: Refers to the **datatype name** of the variables type
+* ```type```: Refers to the [[**datatype name**|Nan-Adapter-Datatypes]] of the variables type
 
 ## block objects
 A block object is an object that must contain at least one attribute:
