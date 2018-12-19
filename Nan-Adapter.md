@@ -43,7 +43,7 @@ A connection is an Object with the following attributes:
 * ```startPort```: The index of the port in the ```startBlock```
 * ```endPort```: The index of the port in the ```endBlock```
 
-**All connections must be between ports of the same type, or otherwise the typecheck will fail!**
+**All connections must be between ports of the same type, or otherwise the** **[[typecheck|Nan-Adapter-TypeChecking]]** **will fail!**
 
 ## Error checking
 The constructor of a ```Interpreter.Program``` might throw errors, in which case these error objects may contain a ```functionID``` and a ```blockID``` attribute, indicating where the error occured.
