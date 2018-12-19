@@ -1,5 +1,5 @@
 # Type checking
-The Interpreter has very strong type requirements, namely: there are no implicit conversions, the start and end **[[datatypes|Nan-Adapter-Datatypes]]** of a connection must always be the same!
+The Interpreter has very strong type requirements, namely: there are no implicit conversions, the start and end **[[datatypes|Nan-Adapter-Datatypes]]** of a **connection** must always be the same!
 
 Luckily the Interpreter can do the typechecking for you!
 A typecheck is automatically invoked whenever you run a Program that you haven't typechecked before manually.
