@@ -4,3 +4,4 @@
     * [[Block types|Nan-Adapter-Block-types]]
     * [[Primitives|Nan-Adapter-Primitives]]
     * [[Datatypes|Nan-Adapter-Datatypes]]
+    * [[Type checks|Nan-Adapter-TypeChecking]]
