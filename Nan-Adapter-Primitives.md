@@ -9,22 +9,22 @@ Example output:
     inputs: [ 'Double', 'Double' ],
     outputs: [ 'Double' ],
     name: '+',
-    blockType: 'Expression' },
+    callType: 'Function' },
   { ID: 1,
     inputs: [ 'Double', 'Double' ],
     outputs: [ 'Double' ],
     name: '-',
-    blockType: 'Expression' },
+    callType: 'Function' },
   { ID: 2,
     inputs: [ 'Double', 'Double' ],
     outputs: [ 'Double' ],
     name: '*',
-    blockType: 'Expression' },
+    callType: 'Function' },
   { ID: 3,
     inputs: [ 'Double', 'Double' ],
     outputs: [ 'Double' ],
     name: '/',
-    blockType: 'Expression' } ]
+    callType: 'Expression' } ]
 ```
 The output is an array of **primitive declarations**
 Each **primitive declaration** has the following attributes:
@@ -32,4 +32,4 @@ Each **primitive declaration** has the following attributes:
 * ```inputs```: an Array of **datatype names**
 * ```outputs```: an Array of **datatype names**
 * ```name```: a string containing the name of the function
-* ```blockType```: String, either "Expression" or "Statement"
+* ```callType```: String, either "Function" or "ExpressionStatement"
