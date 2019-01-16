@@ -1,5 +1,5 @@
 # Disclaimer
-Later testing has revealed that single byte-fetches seem to be the fastest anyway, rendering the results of this testing irrelevant
+Later testing has revealed that single-byte fetches seem to be the fastest anyway, rendering the results of this testing irrelevant
 
 ## 32 vs 64-Bit Bytecode on 64-Bit machine
 ### Hypothesis:
