@@ -1,3 +1,6 @@
+# Disclaimer
+Later testing has revealed that single byte-fetches seem to be the fastest anyway, rendering the results of this testing irrelevant
+
 ## 32 vs 64-Bit Bytecode on 64-Bit machine
 ### Hypothesis:
 64-Bit bytecode allows for about the same instructions/second as 32-Bit bytecode on a 64-bit machine, due to alignment requiring a 64-Bit fetch anyway.
